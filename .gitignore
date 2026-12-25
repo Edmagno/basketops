@@ -1,0 +1,7 @@
+# Personal data must never be committed to this public repo
+data/private/
+data/*.local.csv
+*.receipt.*
+.env
+__pycache__/
+.venv/

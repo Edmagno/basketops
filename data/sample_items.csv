@@ -1,0 +1,7 @@
+item,category,shelf_life_days,weekly_demand,stock
+rice,pantry,180,1,1
+beans,pantry,180,2,1
+milk,dairy,7,3,1
+chicken,meat,3,2,0
+lettuce,produce,4,2,0
+coffee,pantry,90,1,0

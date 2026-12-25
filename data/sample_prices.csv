@@ -1,0 +1,14 @@
+item,store,price
+rice,market_a,24.90
+rice,online_c,22.90
+beans,market_a,8.49
+beans,market_b,7.99
+milk,market_a,5.79
+milk,market_b,5.49
+milk,online_c,5.99
+chicken,market_a,18.90
+chicken,market_b,17.50
+lettuce,market_a,4.99
+lettuce,market_b,5.49
+coffee,online_c,16.90
+coffee,market_a,18.90

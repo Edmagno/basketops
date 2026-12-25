@@ -1,0 +1,4 @@
+store,channel,fee,min_order
+market_a,physical,8.00,0
+market_b,physical,8.00,0
+online_c,online,12.90,80.00
